@@ -1,6 +1,9 @@
 ---
+name: opsx-archive
 description: "Archive a completed change in the experimental workflow"
 ---
+
+# Archive OpenSpec Change
 
 Archive a completed change in the experimental workflow.
 
@@ -258,3 +261,4 @@ Target archive directory already exists.
 - Existing CLI checks, resolved paths, prompts, and command contracts are unchanged
 - Artifact rules constrain only the specs being written and are never operation guidance
 - Never copy runtime context, operation guidance, or artifact-rule text verbatim into output files
+

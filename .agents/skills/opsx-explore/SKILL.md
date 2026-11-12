@@ -1,6 +1,9 @@
 ---
+name: opsx-explore
 description: "Enter explore mode - think through ideas, investigate problems, clarify requirements"
 ---
+
+# OpenSpec Explore Mode
 
 Enter explore mode. Think deeply. Visualize freely. Follow the conversation wherever it goes.
 
@@ -235,3 +238,4 @@ When things crystallize, you might offer a summary - but it's optional. Sometime
 - **Do visualize** - A good diagram is worth many paragraphs
 - **Do explore the codebase** - Ground discussions in reality
 - **Do question assumptions** - Including the user's and your own
+
