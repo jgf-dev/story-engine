@@ -29,11 +29,10 @@ The 2.1 rewrite moves core framing from third-person system instructions to a fi
 
 Leave these on for the first session:
 
-- Core: Premise, Variable Init, Writing Style Library, Character Anchor, Dynamic Progression, Atelier Core Pack, Databank, Prose Contract
-- System: Scene Scratchpad, Living World, RP Logic
-- All preference **headers** (the questions). Do not enable every answer under a header.
+- Core: Premise, Variable Init, Writing Style Library, Character Anchor, Dynamic Progression, Living World, Databank, Atelier Core Pack, Prose Contract
+- Preferences: `🎲 RP Logic` (the default world-logic selection) and all preference **headers** (the questions). Do not enable every answer under a header.
 
-Optional and off by default: Unrestricted Content, Settings Reminder, Chain of Thought, and every concrete preference dial (for example `🔥 I Live For Smut`, `📚 Write Me A Novel`, `👤 Your POV`).
+Optional and off by default: Unrestricted Content, Settings Reminder, Chain of Thought, Scene Scratchpad, and every other preference dial (for example `🔥 I Live For Smut`, `📚 Write Me A Novel`, `👤 Your POV`).
 
 ## Preference dials
 
